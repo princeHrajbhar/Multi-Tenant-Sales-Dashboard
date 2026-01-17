@@ -311,5 +311,3 @@ This is a demo project for educational purposes.
 ---
 
 **Built with ❤️ using Next.js and TypeScript**
-#   M u l t i - T e n a n t - S a l e s - D a s h b o a r d  
- 
